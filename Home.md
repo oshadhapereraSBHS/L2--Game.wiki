@@ -5,7 +5,7 @@ Winning and losing
 - loses when enemy is touched. can replay to improve score.
 
 User control
-- directional keys to move player
+- space key for player to jump. directional keys will not be used because the payer will be constantly moving forward and cannot move horizontally or vertically except for jumping
 
 Sprite behaviour
 
