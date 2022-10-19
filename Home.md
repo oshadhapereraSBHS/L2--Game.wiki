@@ -5,7 +5,7 @@
 - player has 3 lives. 1 life is lost each time enemy is touched. can replay to improve score.
 
 ## User control
-- upkey for player to jump. directional keys will not be used because the payer will be constantly moving forward and cannot move horizontally or vertically except for jumping. 
+- upkey for player to jump. directional keys will not be used because the player will be constantly moving forward and cannot move horizontally or vertically except for jumping. 
 - space bar for shooting.
 
 ## Sprite behaviour
