@@ -144,7 +144,7 @@ constant for the total number of sprites and variable for the sprite the player 
 - const SPRITES = num;
 
 ### functions
-
+**_need to complete_**
 - playerMove() {
 if up key is pressed and player is in the canvas, decrease y pos by speed (so moves upwards)
 if up key is not pressed and player is in the canvas, increase y pos by gravity, and increase gravity by 0.4 (so accelerates downwards)
@@ -162,3 +162,15 @@ if player goes below canvas, bring it back to starting position
 
 
 Relevant implications
+
+**_need to complete_**
+
+Development of game using images
+![1](https://user-images.githubusercontent.com/80649645/197664947-33c91370-4ba0-49e9-8c77-2768190b02ce.PNG)
+![2](https://user-images.githubusercontent.com/80649645/197664969-839e43df-590a-4f38-8b3f-ac3cf111009b.PNG)
+![3](https://user-images.githubusercontent.com/80649645/197664980-c9d5860e-10fa-44f3-b640-f75e06f93a18.PNG)
+![4](https://user-images.githubusercontent.com/80649645/197664992-77d8fe9f-9809-4cfb-ab03-0cc675f37a01.PNG)
+![5](https://user-images.githubusercontent.com/80649645/197664999-cacda0d3-66e6-4406-ac55-170ad2b7d9b3.PNG)
+![6](https://user-images.githubusercontent.com/80649645/197665007-7dda790c-6818-4ec7-9dd9-c93674c2a483.PNG)
+![7](https://user-images.githubusercontent.com/80649645/197665014-4d68e591-c2d5-4512-8a25-c8da7c90eb27.PNG)
+![8](https://user-images.githubusercontent.com/80649645/197665026-aef80264-f462-40f7-8f9c-7d56cb783d47.PNG)
