@@ -19,102 +19,102 @@
 
 ### variables
 
--//imgs for player/enemy/background
--var player = new Image();
--player.src = "source/url.png"
--var player = new Image();
--player.src = "source/url.png"
--var player = new Image();
--player.src = "source/url.png"
+imgs for player/enemy/background
+- var player = new Image();
+player.src = "source/url.png"
+- var player = new Image();
+player.src = "source/url.png"
+- var player = new Image();
+player.src = "source/url.png"
 
--//constants for background properties
--//constants for background physical properties
--const BACKGROUND_X_POS = num;
--const BACKGROUND_Y_POS = num;
--const BACKGROUND_WIDTH = num;
--const BACKGROUND_HEIGHT = num;
--//constants and variables for player properties relating to source image
--const BACKGROUND_SOURCE_X_POS = num;
--const BACKGROUND_SOURCE_Y_POS = num;
--const BACKGROUND_SOURCE_WIDTH = num;
--const BACKGROUND_SOURCE_HEIGHT = num;
+constants for background properties
+constants for background physical properties
+- const BACKGROUND_X_POS = num;
+- const BACKGROUND_Y_POS = num;
+- const BACKGROUND_WIDTH = num;
+- const BACKGROUND_HEIGHT = num;
+constants and variables for player properties relating to source image
+- const BACKGROUND_SOURCE_X_POS = num;
+- const BACKGROUND_SOURCE_Y_POS = num;
+- const BACKGROUND_SOURCE_WIDTH = num;
+- const BACKGROUND_SOURCE_HEIGHT = num;
 
--//variables and constants for player properties
--//constants and variables for player's physical properties
--const PLAYER_HEIGHT = num;
--const PLAYER_WIDTH = num;
--var playerXpos = num;
--var playerYpos = num;
--var playerSpeed = num;
--//constants and variables for player properties relating to source image for the generation of changing sprites
--var playerSourceXpos = num;
--var playerSourceYpos = num;
--const PLAYER_SOURCE_WIDTH = num;
--const PLAYER_SOURCE_HEIGHT = num;
--//variable for player starting y position used in controlling player movement (stopping player from walking when it is jumping)
--var playerStartYpos = num;
+variables and constants for player properties
+constants and variables for player's physical properties
+- const PLAYER_HEIGHT = num;
+- const PLAYER_WIDTH = num;
+- var playerXpos = num;
+- var playerYpos = num;
+- var playerSpeed = num;
+constants and variables for player properties relating to source image for the generation of changing sprites
+- var playerSourceXpos = num;
+- var playerSourceYpos = num;
+- const PLAYER_SOURCE_WIDTH = num;
+- const PLAYER_SOURCE_HEIGHT = num;
+variable for player starting y position used in controlling player movement (stopping player from walking when it is jumping)
+- var playerStartYpos = num;
 
--//variables and constants for enemy properties
--//constants and variables for enemy's physical properties
--const ENEMY_SIZE = num;
--var enemyXpos = num;
--var enemyYpos = num;
--var enemySpeed = num;
--//constants and variables for player properties relating to source image for the generation of changing sprites
--const ENEMY_SOURCE_X_POS = num;
--const ENEMY_SOURCE_Y_POS = num;
--const ENEMY_SOURCE_WIDTH = num;
--const ENEMY_SOURCE_HEIGHT = num;
+variables and constants for enemy properties
+constants and variables for enemy's physical properties
+- const ENEMY_SIZE = num;
+- var enemyXpos = num;
+- var enemyYpos = num;
+- var enemySpeed = num;
+constants and variables for player properties relating to source image for the generation of changing sprites
+- const ENEMY_SOURCE_X_POS = num;
+- const ENEMY_SOURCE_Y_POS = num;
+- const ENEMY_SOURCE_WIDTH = num;
+- const ENEMY_SOURCE_HEIGHT = num;
 
--//variables and constants for bullet properties
--var bulletStartXpos = num;
--var bulletStartYpos = num;
--const BULLET_SIZE = num;
--var bulletXpos = num;
--var bulletYpos = num;
--var bulletSpeed = num;
+variables and constants for bullet properties
+- var bulletStartXpos = num;
+- var bulletStartYpos = num;
+- const BULLET_SIZE = num;
+- var bulletXpos = num;
+- var bulletYpos = num;
+- var bulletSpeed = num;
 
--//constants for road image
--const ROAD_WIDTH = num;
--const ROAD_HEIGHT = num;
--const ROAD_Y_POS =num;
--const ROAD_X_POS = num;
+constants for road image
+- const ROAD_WIDTH = num;
+- const ROAD_HEIGHT = num;
+- const ROAD_Y_POS =num;
+- const ROAD_X_POS = num;
 
--//variables for total for enemy & bullet, and whether enemy & bullet are being made - used to control how much enemies & bullets appear at the screen
--var totalEnemies = num;
--var makingEnemies = Boolean
--var totalBullets = num;
--var makingBullets = Boolean
+variables for total for enemy & bullet, and whether enemy & bullet are being made - used to control how much enemies & bullets appear at the screen
+- var totalEnemies = num;
+- var makingEnemies = Boolean
+- var totalBullets = num;
+- var makingBullets = Boolean
 
--//arrays for enemy, bullets and player sprites
--var enemies = [];
--var bullets = [];
--var sprites = [];
+arrays for enemy, bullets and player sprites
+- var enemies = [];
+- var bullets = [];
+- var sprites = [];
 
--//constant for the total number of sprites and variable for the sprite the player is currently in
--const SPRITES = num;
--var spriteNum = num;
+constant for the total number of sprites and variable for the sprite the player is currently in
+- const SPRITES = num;
+- var spriteNum = num;
 
--//constants for key codes used in registering player input for movement and shooting bullets
--const UP_KEY = num;
--const SPACE_KEY = num;
+constants for key codes used in registering player input for movement and shooting bullets
+- const UP_KEY = num;
+- const SPACE_KEY = num;
 
--//variables to reguster whether a key is pressed, based on the previously mentioned key codes
--var upKeyPress = Boolean
--var spaceKeyPress = Boolean
+variables to reguster whether a key is pressed, based on the previously mentioned key codes
+- var upKeyPress = Boolean
+- var spaceKeyPress = Boolean
 
 variable for gravity for when player is moving down
--var gravity = num;
+- var gravity = num;
 
 variables for controlling speed of enemies
--var maxEnemySpeed = num;
--var minEnemySpeed = num;
+- var maxEnemySpeed = num;
+- var minEnemySpeed = num;
 
 variable for level, score, lives and username
--var level = text
--var score = num;
--var lives = num;
--var username = text
+- var level = text
+- var score = num;
+- var lives = num;
+- var username = text
 
 variables for counting used and remaining bullets
 - var bulletCount=num;
