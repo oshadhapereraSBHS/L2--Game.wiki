@@ -161,11 +161,12 @@ if player goes below canvas, bring it back to starting position
 - keyReleased(evt){}
 
 
-Relevant implications
+### Relevant implications
 
 **_need to complete_**
 
-Development of game using images
+### Development of game using images
+
 ![1](https://user-images.githubusercontent.com/80649645/197664947-33c91370-4ba0-49e9-8c77-2768190b02ce.PNG)
 ![2](https://user-images.githubusercontent.com/80649645/197664969-839e43df-590a-4f38-8b3f-ac3cf111009b.PNG)
 ![3](https://user-images.githubusercontent.com/80649645/197664980-c9d5860e-10fa-44f3-b640-f75e06f93a18.PNG)
