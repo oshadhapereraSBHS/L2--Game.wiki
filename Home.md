@@ -103,20 +103,20 @@
 -var upKeyPress = Boolean
 -var spaceKeyPress = Boolean
 
--//variable for gravity for when player is moving down
+variable for gravity for when player is moving down
 -var gravity = num;
 
--//variables for controlling speed of enemies
+variables for controlling speed of enemies
 -var maxEnemySpeed = num;
 -var minEnemySpeed = num;
 
--//variable for level, score, lives and username
+variable for level, score, lives and username
 -var level = text
 -var score = num;
 -var lives = num;
 -var username = text
 
--//variables for counting used and remaining bullets
+variables for counting used and remaining bullets
 -var bulletCount=num;
 -var bulletsRemaining = num;
 
