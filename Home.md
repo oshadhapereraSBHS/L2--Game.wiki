@@ -117,8 +117,8 @@ variable for level, score, lives and username
 -var username = text
 
 variables for counting used and remaining bullets
--var bulletCount=num;
--var bulletsRemaining = num;
+- var bulletCount=num;
+- var bulletsRemaining = num;
 
 
 
