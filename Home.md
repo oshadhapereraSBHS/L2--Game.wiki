@@ -27,62 +27,33 @@ player.src = "source/url.png"
 - var player = new Image();
 player.src = "source/url.png"
 
-constants for background properties
-constants for background physical properties
-- const BACKGROUND_X_POS = num;
-- const BACKGROUND_Y_POS = num;
-- const BACKGROUND_WIDTH = num;
-- const BACKGROUND_HEIGHT = num;
-
-constants and variables for player properties relating to source image
-- const BACKGROUND_SOURCE_X_POS = num;
-- const BACKGROUND_SOURCE_Y_POS = num;
-- const BACKGROUND_SOURCE_WIDTH = num;
-- const BACKGROUND_SOURCE_HEIGHT = num;
-
-variables and constants for player properties
-constants and variables for player's physical properties
-- const PLAYER_HEIGHT = num;
-- const PLAYER_WIDTH = num;
+variables for player properties
+variables for player's physical properties
 - var playerXpos = num;
 - var playerYpos = num;
 - var playerSpeed = num;
 
-constants and variables for player properties relating to source image for the generation of changing sprites
+variables for player properties relating to source image for the generation of changing sprites
 - var playerSourceXpos = num;
 - var playerSourceYpos = num;
-- const PLAYER_SOURCE_WIDTH = num;
-- const PLAYER_SOURCE_HEIGHT = num;
+
 
 variable for player starting y position used in controlling player movement (stopping player from walking when it is jumping)
 - var playerStartYpos = num;
 
-variables and constants for enemy properties
-constants and variables for enemy's physical properties
-- const ENEMY_SIZE = num;
+variables for enemy properties
+variables for enemy's physical properties
 - var enemyXpos = num;
 - var enemyYpos = num;
 - var enemySpeed = num;
 
-constants and variables for player properties relating to source image for the generation of changing sprites
-- const ENEMY_SOURCE_X_POS = num;
-- const ENEMY_SOURCE_Y_POS = num;
-- const ENEMY_SOURCE_WIDTH = num;
-- const ENEMY_SOURCE_HEIGHT = num;
 
-variables and constants for bullet properties
+variables for bullet properties
 - var bulletStartXpos = num;
 - var bulletStartYpos = num;
-- const BULLET_SIZE = num;
 - var bulletXpos = num;
 - var bulletYpos = num;
 - var bulletSpeed = num;
-
-constants for road image
-- const ROAD_WIDTH = num;
-- const ROAD_HEIGHT = num;
-- const ROAD_Y_POS =num;
-- const ROAD_X_POS = num;
 
 variables for total for enemy & bullet, and whether enemy & bullet are being made - used to control how much enemies & bullets appear at the screen
 - var totalEnemies = num;
@@ -95,13 +66,8 @@ arrays for enemy, bullets and player sprites
 - var bullets = [];
 - var sprites = [];
 
-constant for the total number of sprites and variable for the sprite the player is currently in
-- const SPRITES = num;
+variable for the sprite the player is currently in
 - var spriteNum = num;
-
-constants for key codes used in registering player input for movement and shooting bullets
-- const UP_KEY = num;
-- const SPACE_KEY = num;
 
 variables to reguster whether a key is pressed, based on the previously mentioned key codes
 - var upKeyPress = Boolean
@@ -127,6 +93,56 @@ variables for counting used and remaining bullets
 
 
 ### constants
+
+constants for background properties
+constants for background physical properties
+- const BACKGROUND_X_POS = num;
+- const BACKGROUND_Y_POS = num;
+- const BACKGROUND_WIDTH = num;
+- const BACKGROUND_HEIGHT = num;
+
+constants and variables for player properties relating to source image
+- const BACKGROUND_SOURCE_X_POS = num;
+- const BACKGROUND_SOURCE_Y_POS = num;
+- const BACKGROUND_SOURCE_WIDTH = num;
+- const BACKGROUND_SOURCE_HEIGHT = num;
+
+variables and constants for player properties
+constants and variables for player's physical properties
+
+- const PLAYER_HEIGHT = num;
+- const PLAYER_WIDTH = num;
+
+constants and variables for player properties relating to source image for the generation of changing sprites
+- const PLAYER_SOURCE_WIDTH = num;
+- const PLAYER_SOURCE_HEIGHT = num;
+
+variables and constants for enemy properties
+constants and variables for enemy's physical properties
+- const ENEMY_SIZE = num;
+
+constants and variables for player properties relating to source image for the generation of changing sprites
+- const ENEMY_SOURCE_X_POS = num;
+- const ENEMY_SOURCE_Y_POS = num;
+- const ENEMY_SOURCE_WIDTH = num;
+- const ENEMY_SOURCE_HEIGHT = num;
+
+constants for bullet properties
+- const BULLET_SIZE = num;
+
+constants for road image
+- const ROAD_WIDTH = num;
+- const ROAD_HEIGHT = num;
+- const ROAD_Y_POS =num;
+- const ROAD_X_POS = num;
+
+constants for key codes used in registering player input for movement and shooting bullets
+- const UP_KEY = num;
+- const SPACE_KEY = num;
+
+constant for the total number of sprites and variable for the sprite the player is currently in
+- const SPRITES = num;
+
 ### functions
 
 - playerMove() {
