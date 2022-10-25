@@ -33,6 +33,7 @@ constants for background physical properties
 - const BACKGROUND_Y_POS = num;
 - const BACKGROUND_WIDTH = num;
 - const BACKGROUND_HEIGHT = num;
+
 constants and variables for player properties relating to source image
 - const BACKGROUND_SOURCE_X_POS = num;
 - const BACKGROUND_SOURCE_Y_POS = num;
@@ -46,11 +47,13 @@ constants and variables for player's physical properties
 - var playerXpos = num;
 - var playerYpos = num;
 - var playerSpeed = num;
+
 constants and variables for player properties relating to source image for the generation of changing sprites
 - var playerSourceXpos = num;
 - var playerSourceYpos = num;
 - const PLAYER_SOURCE_WIDTH = num;
 - const PLAYER_SOURCE_HEIGHT = num;
+
 variable for player starting y position used in controlling player movement (stopping player from walking when it is jumping)
 - var playerStartYpos = num;
 
@@ -60,6 +63,7 @@ constants and variables for enemy's physical properties
 - var enemyXpos = num;
 - var enemyYpos = num;
 - var enemySpeed = num;
+
 constants and variables for player properties relating to source image for the generation of changing sprites
 - const ENEMY_SOURCE_X_POS = num;
 - const ENEMY_SOURCE_Y_POS = num;
