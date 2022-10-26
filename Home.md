@@ -19,6 +19,19 @@
 - error prevention
 
 ## What was done in response
+- a progress bar showing no. of lives left was created
+
+## Heuristics
+1. Visibility of system status - A progress bar visually shows how many lives are left. In addition to this, no. of lives, score, and no. of remaining bullets is show using numbers at the top of the canvas.
+2. Match between system and the real world - Instructions are provided in everyday talking language. For example, I have not used jargon like 'array' or 'function'.
+3. User control and freedom
+4. Consistency and standards - I have used a traditional layout for the game with standard words like 'score' and 'lives' to describe game elements. Inputs come from space bar for shooting and up key for going upwards, which is a standard used in many games.
+5. Error prevention
+6. Recognition rather than recall
+7. Flexibility and efficiency of use - User is able to choose a variety of levels. The level chosen will determine the number of bullets, speed of enemies and the number of enemies.
+8. Aesthetic and minimalist design - The only object on the screen is the canvas so it doesn't compete with other things for attention. The game itself is minimalist, with only objects present being the background, player, enemies and bullets (when space bar is pressed)
+9. Help users recognize, diagnose and recover from errors
+10. Help and documentation - Clear instructions are provided at the start of the game. 
 
 ## Code planning
 
