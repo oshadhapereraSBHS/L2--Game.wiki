@@ -179,11 +179,11 @@ if player goes below canvas, bring it back to starting position
 - keyReleased(evt){}
 
 
-### Relevant implications
+## Relevant implications
 
 **_need to complete_**
 
-### Development of game using images
+## Development of game using images
 
 development process is explained in GitHub tickets (in projects space) and commits
 
