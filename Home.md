@@ -12,6 +12,9 @@
 - Player loops between 4 sprites to give the impression that the player is constantly moving forward. When jumping, the looping will go the 'standing sprite' and pause so that the player doesn't appear to be walking while jumping
 
 ## Feedback
+- adding sound effects
+- status bar to show lives
+- having an option to leave game after endscreen
 
 ## What was done in response
 
