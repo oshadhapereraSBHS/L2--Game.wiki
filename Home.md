@@ -15,6 +15,8 @@
 - adding sound effects
 - status bar to show lives
 - having an option to leave game after endscreen
+- play/pause buttons?
+- error prevention
 
 ## What was done in response
 
