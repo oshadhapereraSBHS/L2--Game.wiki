@@ -14,20 +14,20 @@
 ## Feedback
 - adding sound effects
 - status bar to show lives
-- having an option to leave game after endscreen
-- play/pause buttons?
-- error prevention
+- play/pause buttons
 
 ## What was done in response
-- a progress bar showing no. of lives left was created
+- sound effects were added as background music, effect for shooting bullet, and effect for gameover. This makes the game more thrilling and engaging
+- a progress bar showing no. of lives left was created. This relates to Nielsen's heuristic of showing system status, and the user can have a visual to cue to no. of lives, in addition to the written number
+- play/pause buttons added. Event listeners were used to then run mainloop if play is pressed, and stop mainloop if pause if pressed. Again, this strengthens the game's heuristics by giving users an emergency exit by offering the option to pause.
 
 ## Heuristics
 1. Visibility of system status - A progress bar visually shows how many lives are left. In addition to this, no. of lives, score, and no. of remaining bullets is show using numbers at the top of the canvas.
 2. Match between system and the real world - Instructions are provided in everyday talking language. For example, I have not used jargon like 'array' or 'function'.
-3. User control and freedom
+3. User control and freedom - Play / pause buttons are available so the user can pause and retstart the game anytime they want
 4. Consistency and standards - I have used a traditional layout for the game with standard words like 'score' and 'lives' to describe game elements. Inputs come from space bar for shooting and up key for going upwards, which is a standard used in many games.
 5. Error prevention
-6. Recognition rather than recall
+6. Recognition rather than recall - Standard symbols like play/pause symbols. Same word is used to refer to specific things. e.g. When space bar is pressed, 'bullets' are shot. The word bullets used throughout (it is not replaced by the word ammo or ammunition or shots, etc)
 7. Flexibility and efficiency of use - User is able to choose a variety of levels. The level chosen will determine the number of bullets, speed of enemies and the number of enemies.
 8. Aesthetic and minimalist design - The only object on the screen is the canvas so it doesn't compete with other things for attention. The game itself is minimalist, with only objects present being the background, player, enemies and bullets (when space bar is pressed)
 9. Help users recognize, diagnose and recover from errors
