@@ -30,7 +30,7 @@
 6. Recognition rather than recall - Standard symbols like play/pause symbols. Same word is used to refer to specific things. e.g. When space bar is pressed, 'bullets' are shot. The word bullets used throughout (it is not replaced by the word ammo or ammunition or shots, etc)
 7. Flexibility and efficiency of use - User is able to choose a variety of levels. The level chosen will determine the number of bullets, speed of enemies and the number of enemies.
 8. Aesthetic and minimalist design - The only object on the screen is the canvas so it doesn't compete with other things for attention. The game itself is minimalist, with only objects present being the background, player, enemies and bullets (when space bar is pressed)
-9. Help users recognize, diagnose and recover from errors
+9. Help users recognize, diagnose and recover from errors - Instruction are provided at start of game. Additionally, help documentation is available by clicking the 'help' button at the bottom of the page
 10. Help and documentation - Clear instructions are provided at the start of the game. 
 
 ## Code planning
@@ -195,3 +195,4 @@ development process is explained in GitHub tickets (in projects space) and commi
 ![6](https://user-images.githubusercontent.com/80649645/197665007-7dda790c-6818-4ec7-9dd9-c93674c2a483.PNG)
 ![7](https://user-images.githubusercontent.com/80649645/197665014-4d68e591-c2d5-4512-8a25-c8da7c90eb27.PNG)
 ![8](https://user-images.githubusercontent.com/80649645/197665026-aef80264-f462-40f7-8f9c-7d56cb783d47.PNG)
+![9](https://user-images.githubusercontent.com/80649645/198958537-1022737a-042e-48e2-93c7-bbf053249ef1.PNG)
