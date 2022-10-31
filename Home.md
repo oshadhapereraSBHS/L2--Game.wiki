@@ -8,6 +8,9 @@
 - Up key for player to jump. Other directional keys will not be used because the player will be constantly moving forward and cannot move horizontally or vertically except for jumping. 
 - Space bar for shooting.
 
+- Play/pause buttons can be pressed to start/stop game. 
+- Help button can be pressed if they want to reread instructions
+
 ## Sprite behaviour
 - Player loops between 4 sprites to give the impression that the player is constantly moving forward. When jumping, the looping will go the 'standing sprite' and pause so that the player doesn't appear to be walking while jumping
 
