@@ -196,6 +196,12 @@ reshow instructions if help button is pressed, using innerHTML
 
 - makingEnemies(){
 set enemy properties
+create enemy object with those properties
+push enemy objects into bullets array
+}
+
+- makingBullets(){
+set bullet properties
 create bullet object with those properties
 push bullet objects into bullets array
 }
@@ -212,8 +218,6 @@ make new multidimensional array that will have each sprite as an element, and lo
 first element of each element is the source x pos of player img
 second element of each element is the source y pos of player img
 when player is jumping, switch back to sprite number 1
-
-
 }
 
 - reload(){
