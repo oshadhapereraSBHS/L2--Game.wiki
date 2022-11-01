@@ -302,6 +302,16 @@ play game over music
 calculate high score
 add game over text
 }
+## Trialling/Changing
+All of the trialling done with coding approaches and game elements are explained in tickets under the planning section in the projects tabs. As a summary:
+- All of the images used such as the background, player and enemy were reworked from coloured rectangles, as images would provide more aesthetic quality.
+- Initially, I considered adding another element that would go across the screen like the enmies, but would increase the player's lives when touched. However, I thought that this would make the game more cluttered, and that it would decrease the straightforwardness of the game. With just the player and enemies, the player can clearly all the enemies (with no other objects competing with it) and there is the simple goal of surviving the longest while remaining alive.
+- Nielsen's heuristics were considered throughout the development process, and this resulted in adding play/pause buttons and help buttons.
+- Different coding approaches were tried out (these are explained in the tickets). An example is using an event listener to check whether the help button was pressed rather than using an onclick function. This was because I needed to alter a seperate paragraph element when the button was clicked.
+- As shown below in the images section, the player was not animated at first. Animating was done to make it more dynamic and engaging.
+- Rather than using a javascript function that would automatically calculate the status bar's length based on the number of lives, I used the simpler approach of using colorRect to draw two seperate rectangles 'fused together' by modifying their x and y positions. The rectangles would then alter their length based on the no. of lives.
+
+- *The tickets under the planning page in the projects tab might not load when it is clicked on for the first time. Please reload the page again as there quite a few tickets in that page, and the page usually works when it is refreshed.
 
 ## Relevant implications
 
