@@ -48,6 +48,14 @@ player.src = "source/url.png"
 - var player = new Image();
 player.src = "source/url.png"
 
+sounds for music/sound effects
+- var bulletSound = document.createElement("audio")
+bulletSound.src = "bulletsound.mp4"
+- var music = document.createElement("audio")
+music.src = "music.mp4"
+- var gameOver = document.createElement("audio")
+gameOver.src = "gameover.mp4"
+
 variables for player properties
 variables for player's physical properties
 - var playerXpos = num;
@@ -78,9 +86,9 @@ variables for bullet properties
 
 variables for total for enemy & bullet, and whether enemy & bullet are being made - used to control how much enemies & bullets appear at the screen
 - var totalEnemies = num;
-- var makingEnemies = Boolean
+- var makingEnemies = false
 - var totalBullets = num;
-- var makingBullets = Boolean
+- var makingBullets = false
 
 arrays for enemy, bullets and player sprites
 - var enemies = [];
@@ -91,8 +99,8 @@ variable for the sprite the player is currently in
 - var spriteNum = num;
 
 variables to reguster whether a key is pressed, based on the previously mentioned key codes
-- var upKeyPress = Boolean
-- var spaceKeyPress = Boolean
+- var upKeyPress = false;
+- var spaceKeyPress = false;
 
 variable for gravity for when player is moving down
 - var gravity = num;
@@ -111,7 +119,8 @@ variables for counting used and remaining bullets
 - var bulletCount=num;
 - var bulletsRemaining = num;
 
-
+variable for checking whether play or pause is pressed
+- var playGame = false;
 
 ### constants
 
@@ -165,22 +174,130 @@ constant for the total number of sprites and variable for the sprite the player 
 - const SPRITES = num;
 
 ### functions
-**_need to complete_**
+
+- setInterval(function(){
+increase score by 1 every 0.5 seconds if playgame == true and lives > 0
+})
+
+- window.onload = function(){
+run mainloop 20 times per second
+ask username
+if username is not entered, ask again
+ask level
+convert entered string into lowercase for checking whether valid level was entered
+if level is not entered, ask again
+change total enemies, enemy speeds and total bullets based on level
+alert instructions
+}
+
+- help (){
+reshow instructions if help button is pressed, using innerHTML
+}
+
+- makingEnemies(){
+set enemy properties
+create bullet object with those properties
+push bullet objects into bullets array
+}
+
+- progress(){
+draw a red and grey rectangle to create a status bar. the length of each rectangle will be based on the no. of lives left
+}
+
 - playerMove() {
 if up key is pressed and player is in the canvas, decrease y pos by speed (so moves upwards)
 if up key is not pressed and player is in the canvas, increase y pos by gravity, and increase gravity by 0.4 (so accelerates downwards)
 if player goes below canvas, bring it back to starting position 
+make new multidimensional array that will have each sprite as an element, and loop through it
+first element of each element is the source x pos of player img
+second element of each element is the source y pos of player img
+when player is jumping, switch back to sprite number 1
+
+
 }
 
-- enemyMove(){}
-- bulletMove(){}
-- makeBullets(){}
-- makeEnemies(){}
-- drawEnemies(){}
-- drawBullets(){]
-- keyPressed(evt){}
-- keyReleased(evt){}
+- reload(){
+if lives are not left, ask whethery they want to play again
+if yes, reload page and set lives to 3
+if no, display thanks message and remove play/pause buttons
+}
 
+- calculateHighScore(){
+set highscore to 0 and store it in local storage
+if new score is higher than stored value, update highscore to new value
+}
+
+- calculateBulletsRemaining(){
+if bullets are left, calculate how many are left using totalBullets - bulletCount
+if none are left, display zero
+}
+
+- keyPressed(evt){
+if evt.keycode is for up key, then upKeyPress = true
+if evt.keyCode is for space key and play button is pressed, then spaceKeyPress = true, make bullets, increase bullet count by 1, and play sound effect
+}
+
+- keyReleased(evt){
+if evt.keyCode is for up key, then upKeyPress = false
+if evt.keyCode is for space key, then spaceKeyPress = false
+}
+
+- pause(evt){
+if pause button pressed, playGame = false;
+}
+
+- play(evt){
+if play button pressed, playGame = true
+}
+
+- playerAnimation(){
+const for frame rate
+set playerSourceXpos to the x value given by the for condition
+set playerSourceYpos to the y value given by the for condition
+change spriteNum by frame rate
+when the loop has gone through all sprites, switch back to first sprite
+}
+
+- enemyMove(){
+for each enemy in enemies array
+increase enemy x pos by enemy speed
+when enemy goes out the canvas, move it back to starting position, and randomise its y position and speed
+when enemy is touching player, (so overlapping either horizontally or vertically) move it back to starting position, and randmise its y position and speed
+}
+
+- bulletMove(){
+for each bullet element in bullets array
+increase bullet x pos by bullet speed
+if the bullets go out the canvas, delete that bullet element
+for each enemy element
+if enemy is touching bullet, move that enemy out of the canvas and randomise its y pos and speed. Also take bullet out of the canvas so it will be deleted
+remove undefined (e.g. deleted) enemy elements from their array
+}
+
+- drawEnemies(){
+drawing enemy images by using the syntax defined in drawImg function - source, sprite X position, sprite Y position, sprite width, sprite height, source x position, source y position, source width, source player
+}
+- drawBullets(){
+function for drawing player sprites using the same syntax as above
+}
+- mainloop(){
+draw background image
+pasue background music
+if lives are left
+add event listeners for play/pause/help buttons
+draw player and road
+use canvasContext to add text and shadows
+draw status bar and enemy objects
+if makingEnemies == true, make enemy objects for each element in array
+if play button is pressed, play background music
+event listeners for pressing space and up key
+calculate remaining bullets, move player and enemy, animate player
+if bullets are left, move bullets, draw bullets imgs and make bullet objects if makingBullets id true
+if lives are not left
+play game over music
+calculate high score
+add game over text
+}
 
 ## Relevant implications
 
