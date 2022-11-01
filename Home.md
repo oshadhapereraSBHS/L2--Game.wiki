@@ -318,6 +318,8 @@ All of the trialling done with coding approaches and game elements are explained
 - Functionality
 Functionality refers to the game running smoothly without bugs and without confusing the user at any stage of the game. To make a functional game, it is important to initially plan it and then break it down into sections. I have done that through the GitHub Wiki section - where the upper sections consist of the plan of the game including game overview, sprite movements, and the bottom sections include breaking down complex parts into workable segments including listing out the functions and what they do. In addition to this, I have also used the projects section in GitHub to create tickets that contained each of these steps. The tickets helped me in completing the ticket, fixing any issues/bugs, commiting the updated file and then reevaluating the game. In terms of how I have used these elements to improve the functionality of my game, I initally included alerts to give instructions to the player.
 
+## Evaluation of using project planning and version control methods
+
 ## Development of game using images
 
 development process is explained in GitHub tickets (in projects space) and commits
