@@ -1,3 +1,6 @@
+Notes and examples on the game development process, trialling, debugging, and iterative improvements can be found in the GitHub Wiki, commits, project tickets and issues section (all issues are marked as closed). Notes are also written on the .html source file.
+
+
 ## Game overview
 - Player will have to jump or use bullets to stop enemies from hitting the player. 
 
