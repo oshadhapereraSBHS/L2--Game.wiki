@@ -340,3 +340,14 @@ development process is explained in GitHub tickets (in projects space) and commi
 ![7](https://user-images.githubusercontent.com/80649645/197665014-4d68e591-c2d5-4512-8a25-c8da7c90eb27.PNG)
 ![8](https://user-images.githubusercontent.com/80649645/197665026-aef80264-f462-40f7-8f9c-7d56cb783d47.PNG)
 ![9](https://user-images.githubusercontent.com/80649645/198958537-1022737a-042e-48e2-93c7-bbf053249ef1.PNG)
+
+## Links
+
+Commits https://github.com/oshadhapereraSBHS/L2--Game
+Planning (tickets) https://github.com/oshadhapereraSBHS/L2--Game/projects/1
+Wiki https://github.com/oshadhapereraSBHS/L2--Game/wiki
+Issues https://github.com/oshadhapereraSBHS/L2--Game/issues?q=is%3Aissue+is%3Aclosed
+Pull requests (opening/closing branches) https://github.com/oshadhapereraSBHS/L2--Game/pulls?q=is%3Apr+is%3Aclosed
+
+Note:
+Please refresh the page if the planning page (which is shown under the projects tab under the heading projects (classicl) at https://github.com/oshadhapereraSBHS/L2--Game/projects/1) shows up empty. There are quite a few tickets created, and they will show up once the page is refreshed (sometimes it doesn’t work properly for some reason).
