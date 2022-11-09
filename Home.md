@@ -4,10 +4,10 @@ Notes and examples on the game development process, trialling, debugging, and it
 ## Game overview
 - Player will have to jump or use bullets to stop enemies from hitting the player. Aim is to survive as long as possible.
 
-## Winning and losing
+### Winning and losing
 - Player has 3 lives. 1 life is lost each time enemy is touched. Can use bullets to shoot enemy. No of bullets available will depend on level chosen, and player will get 5 extra bullets for every coin collected. Player loses game when it has no more lives. Can replay to improve score.
 
-## User control
+### User control
 - Up key for player to jump. Other directional keys will not be used because the player will be constantly moving forward and cannot move horizontally or vertically except for jumping. 
 - Space bar for shooting.
 
@@ -15,7 +15,7 @@ Notes and examples on the game development process, trialling, debugging, and it
 - Help button can be pressed if they want to reread instructions
 - New player button can be pessed to delte data e.g. username, highscore, stored in local storage
 
-## Sprite behaviour
+### Sprite behaviour
 - Player loops between 4 sprites to give the impression that the player is constantly moving forward. When jumping, the looping will go the 'standing sprite' and pause so that the player doesn't appear to be walking while jumping
 - Other objects include the road and background that is drawn using a drawImg(src,x,y,w,h) function - these objects will not move
 - Bullets drawn using colorRect(x,y,w,h,c) function - moves left horizontally
@@ -29,7 +29,7 @@ Notes and examples on the game development process, trialling, debugging, and it
 - a new player button
 - cancel button for more user freedom
 
-## What was done in response
+### What was done in response
 - sound effects were added as background music, effect for shooting bullet, and effect for gameover. This makes the game more thrilling and engaging
 - a progress bar showing no. of lives left was created. This relates to Nielsen's heuristic of showing system status, and the user can have a visual to cue to no. of lives, in addition to the written number
 - play/pause buttons added. Event listeners were used to then run mainloop if play is pressed, and stop mainloop if pause if pressed. Again, this strengthens the game's heuristics by giving users an emergency exit by offering the option to pause.
@@ -37,7 +37,7 @@ Notes and examples on the game development process, trialling, debugging, and it
 - A new player button was added, with an onlick function remove items from localStorage when pressed.
 - An exit button was added to the top of the canvas, that the user can press at any stage of the game.
 
-## Heuristics
+### Heuristics
 1. Visibility of system status - A progress bar visually shows how many lives are left. In addition to this, no. of lives, score, and no. of remaining bullets is show using numbers at the top of the canvas.
 2. Match between system and the real world - Instructions are provided in everyday talking language. For example, I have not used jargon like 'array' or 'function'.
 3. User control and freedom - Play / pause buttons are available so the user can pause and retstart the game anytime they want. A cancel button is evailable to stop the game at any time.
