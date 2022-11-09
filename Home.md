@@ -60,6 +60,8 @@ player.src = "source/url.png"
 player.src = "source/url.png"
 - var player = new Image();
 player.src = "source/url.png"
+- var coin = new Image();
+coin.src = "source/url.png"
 
 sounds for music/sound effects
 - var bulletSound = document.createElement("audio")
@@ -102,11 +104,14 @@ variables for total for enemy & bullet, and whether enemy & bullet are being mad
 - var makingEnemies = false
 - var totalBullets = num;
 - var makingBullets = false
+- var totalCoin = num;
+- var makingCoins = false;
 
 arrays for enemy, bullets and player sprites
 - var enemies = [];
 - var bullets = [];
 - var sprites = [];
+- var coins = [];
 
 variable for the sprite the player is currently in
 - var spriteNum = num;
@@ -118,9 +123,11 @@ variables to reguster whether a key is pressed, based on the previously mentione
 variable for gravity for when player is moving down
 - var gravity = num;
 
-variables for controlling speed of enemies
+variables for controlling speed of enemies and coins
 - var maxEnemySpeed = num;
 - var minEnemySpeed = num;
+- var maxCoinSpeed = num;
+- var minCoinSpeed = num;
 
 variable for level, score, lives and username
 - var level = text
@@ -134,6 +141,22 @@ variables for counting used and remaining bullets
 
 variable for checking whether play or pause is pressed
 - var playGame = false;
+
+varible for checking whether username and level is entered
+- var validUsername = true;
+- var validLevel = true;
+
+variable for checking whether game ended
+- var gameStopped = false;
+
+variable for checking whether only the exit button should be displayed (e.g. when entering username, the play/pause buttons are hidden)
+- var displayExit = false;
+
+variable for checking whether play button was pressed
+- var playButtonPressed = false;
+
+variable for checking whether user chose to replay game
+- var replay = false;
 
 ### constants
 
@@ -164,11 +187,21 @@ variables and constants for enemy properties
 constants and variables for enemy's physical properties
 - const ENEMY_SIZE = num;
 
-constants and variables for player properties relating to source image for the generation of changing sprites
+constants and variables for coin properties relating to source image
 - const ENEMY_SOURCE_X_POS = num;
 - const ENEMY_SOURCE_Y_POS = num;
 - const ENEMY_SOURCE_WIDTH = num;
 - const ENEMY_SOURCE_HEIGHT = num;
+
+variables and constants for coin properties
+constants and variables for coin's physical properties
+- const COIN_SIZE = num;
+
+constants and variables for coin properties relating to source image
+- const COIN_SOURCE_X_POS = num;
+- const COIN_SOURCE_Y_POS = num;
+- const COIN_SOURCE_WIDTH = num;
+- const COIN_SOURCE_HEIGHT = num;
 
 constants for bullet properties
 - const BULLET_SIZE = num;
@@ -211,6 +244,12 @@ reshow instructions if help button is pressed, using innerHTML
 set enemy properties
 create enemy object with those properties
 push enemy objects into bullets array
+}
+
+- makingCoins(){
+set coin properties
+create coin object with those properties
+push coin objects into bullets array
 }
 
 - makingBullets(){
@@ -282,6 +321,13 @@ when enemy goes out the canvas, move it back to starting position, and randomise
 when enemy is touching player, (so overlapping either horizontally or vertically) move it back to starting position, and randmise its y position and speed
 }
 
+- coinMove(){
+for each coin in enemies array
+increase coin x pos by enemy speed
+when coin goes out the canvas, move it back to starting position, and randomise its y position and speed
+when coin is touching player, (so overlapping either horizontally or vertically) move it back to starting position, and randmise its y position and speed
+}
+
 - bulletMove(){
 for each bullet element in bullets array
 increase bullet x pos by bullet speed
@@ -294,9 +340,15 @@ remove undefined (e.g. deleted) enemy elements from their array
 - drawEnemies(){
 drawing enemy images by using the syntax defined in drawImg function - source, sprite X position, sprite Y position, sprite width, sprite height, source x position, source y position, source width, source player
 }
+
 - drawBullets(){
-function for drawing player sprites using the same syntax as above
+function for drawing bullet sprites using the same syntax as above
 }
+
+- drawCoins(){
+function for drawing coin sprites using the same syntax as above
+}
+
 - mainloop(){
 draw background image
 pasue background music
@@ -315,6 +367,40 @@ play game over music
 calculate high score
 add game over text
 }
+
+- function reload() {
+if player chooses to play again (when asked using a confirm prompt), then ask level and start playing game when level is chosen
+otherwise, show thank you message and stop game
+}
+
+- function submitLevel(){
+focus cursor on to level button
+set player, enemy and coin positions to default values
+change bullets number, enemy numbers and enemy speeds based on level chosen
+show instructions
+show game canvas
+}
+
+- function showExit(){
+if game is at username or level fields, do not show play/pasue buttons - only show exit button
+}
+
+- function submitUsername(){
+focus cursor onto input field
+ask for username
+show alert asking for username if null value is entered
+when valid value is entered, show levels field
+}
+
+- function deleteData (){
+show confirm prompt to make sure user did not press delete by mistake
+if ok is pressed, delete data stored in local storage
+}
+
+- function progress() {
+draw two rectangles (one red and one grey) and change their size based on no of lives left
+}
+
 ## Trialling/Changing
 All of the trialling done with coding approaches and game elements are explained in tickets under the planning section in the projects tabs. As a summary:
 - All of the images used such as the background, player and enemy were reworked from coloured rectangles, as images would provide more aesthetic quality.
@@ -330,10 +416,11 @@ All of the trialling done with coding approaches and game elements are explained
 ## Relevant implications
 
 ### Functionality
-- Functionality refers to the game running smoothly without bugs and without confusing the user at any stage of the game. I have done tried to make the game fully functional, starting from the use of alert to provide game instructions. A help button is provided below the canvas for the player to reread the instruction anytime they want to make sure they are not confused about the game rules. I have tested boundary cases (such as with the no. of lives and no. of remaining bullets), input fields (username, levels, etc) and collisions to make sure there were no errors. In addition to that, I have used as less input as possible from the user - e.g. using a dropdown menu instead of a input field means the user must choose one of the three available levels. The game was played multiple times using different difficulty settings and choosing different options (such as pressing cancel or providing null values for inputs, trying to shoot even after bullets are used up) to make sure there were no bugs. Providing clear instructions (which I have done through js alerts and through the help button) and making sure there are no errors means the player will have a good user experience, and might return to play the game again. Each element of the game such as the status bar, and the endscreen, were checked seperately to make sure they functioned correctly in all contexts. A play, pause and exit button was added to give the user more freedom so they could pause the game at any point and start playing again. To maintain the correct processes when pause is pressed, I had to make sure the score counting was paused, bullets cannot be shot and the player and enemies can't move when pause is pressed. Again, each element was tested while pause was pressed, and while play was pressed.
+- Functionality refers to the game running smoothly without bugs and without confusing the user at any stage of the game. I have tried to make the game fully functional, starting from the use of alerts to provide game instructions. A help button is provided below the canvas for the player to reread the instruction anytime they want to make sure they are not confused about the game rules. I have tested boundary cases (such as with the no. of lives and no. of remaining bullets) to make sure they worked correctly. I also tested input fields (username, levels, etc) by entering a variety of values such as text, numbers and null values to make sure they worked correctly - for example, the username field accepts any input except null values, in which case an alert is used to ask the user again. Collisions (e.g. player-enemy, player-coin, bullet-enemy, bullet-coin) to make sure there were no errors. In addition to that, I have used as less input as possible from the user - e.g. using a dropdown menu instead of a input field means the user must choose one of the three available levels, and there is less chance of errors happening due to users entering wrong values. The game was played multiple times using different difficulty settings and choosing different options (such as pressing cancel or providing null values for inputs, trying to shoot even after bullets are used up) to make sure there were no bugs - this was done by me, my teacher, sister and a couple of friends. Providing clear instructions (which I have done through js alerts and through the help button) and making sure there are no errors means the player will have a good user experience, and might return to play the game again. Each element of the game such as the status bar, and the endscreen, were checked seperately to make sure they functioned correctly in all contexts. A play, pause and exit button was added to give the user more freedom so they could pause the game at any point and start playing again. To maintain the correct processes when pause is pressed, I had to make sure the score counting was paused, bullets cannot be shot and the player and enemies can't move when pause is pressed. Again, each element was tested while pause was pressed, and while play was pressed. I tested each element in the game and documented them in a testing log and also checked that the game as a whole works correctly without bugs. The file including .html, .css, and .js files were validated on codebeautify.org to further make sure there were no errors in the code. Ultimately, through improving functionality, it is hoped that current users of the game would have a good user experience and would come back to play it again, and that they would recommend the game to others, which would attract even more users. If the game was not functional and made the users confused/frustrated, this would cause current and potential users to stop using the game.
+
 
 ### Aesthetics
-- Aesthetics is the visual aspect of the game, and a visually pleasing game would make the users more interested in the game, and might attract new users who are browsing different games. In terms of aesthetics, I considered minimalism and contrast. The canvas (and the object in it) is centred on the screen, and its larger size and darker colours, along with the absence of any other elements in the background,  mean that it doesn't need to compete with other elements on the screen. In terms of contrast, The canvas is darker coloured, compared with the white coloured screen, so attention is given to the canvas only. The background is a low-resolution image compared to the player and enemies, in order to make the player and enemies stand out. The text used was white coloured to contrast against the darker canvas (so they are clearly seen), and while playing, the text size is displayed at quite a small size so it doesn't compete with the player/enemy/bullets. 
+- Aesthetics is the visual aspect of the game, and a visually pleasing game would make the users more interested in the game, and might attract new users who are browsing different games. Aesthetics is an important element of user interface because it is often a factor that would seperate a quickly-made, poorly designed game from a game to which a lot of time and effort was put in. In terms of aesthetics, I considered minimalism and contrast. The canvas (and the objects in it) is centred on the screen, and its larger size and darker colours makes it the dominant object on the screen. This, along with the absence of other bright/large elements in the background, means the game elements do not need to compete with any other elements on the screen. I have tried to stop the game canvas from being  overcrowded by reducing enemy and coin image sizes, and by deciding to not add any further elements apart from the player, enemies, coins and bullets. In terms of contrast, the canvas is darker coloured, compared with the white coloured screen, so attention is given to the canvas only. The background is a low-resolution image compared to the player, coins and enemies, in order to make the player, coins and enemies stand out. The text used was white coloured to contrast against the darker canvas (so they are clearly seen), and while playing, the text size is displayed at quite a small size so it doesn't compete with the player/enemy/bullets. When displaying the username and level fields, those field needed to take the user's attention so I have used large dark text, with a translucent white background to contrast against the text. In addition to considering contrast and minimalism, I have tried to make the game visually pleasing and unique by using custom fonts and creating my own images using Adobe Photoshop and Pixilart. I also used .css to add paddings and margins to make sure everything was clear and not crowded against one another, and I also used a grid layout to organise elements on the canvas in a visually pleasing way - this was a better approach than using the default block and inline-block display styles because the grid layout allowed me to organise elements into rows and columns. Again, through the effective use of minimalism and contrast, I hoped to improve the aesthetics of the game to retain existing users and attract new users to the game. 
 
 ## Evaluation of using project planning and version control methods
 Firstly, I used the Wiki section of GitHub for 3 purposes: plan the game in a general way (e.g. game overview, player goals, sprite movements), then list out the steps in the form of variables and functions, and then finally discuss the development process. The initial planning stage was useful in getting an idea of the game what my coding approach would look like. For example, because I knew I was going to have a player avoiding enemies coming at them, I decided to first code a player image, then an enemy image, then add movements, then look at collisions, etc. The next part of listing out a rough ideas of the functions and variables needed was useful in actually planning what the specific function would do, and then coding it in the .html file based on my plan. Here, the projects section of GitHub was used to break complex functions into smaller parts then complete each ticket, test for bugs, commit the updated file and re-evaluate. Having these smaller steps was instrumental in tackling complex function like player animations - rather than figuring out how to animate the player in one go, I broke it down into making a multidimensional array, defining source x and y positions by looping through the array, changing the x and y pos of the spritesheet based on those values, setting spriteNum back to zero when it reached the end of the array, etc. This also allowed to me to fix bugs, trial different approaches and improve those smaller steps, which resulted in a better outcome for the game. The tickets also allowed to me to re-evaluate what I have done, and decide whether I should improve an aspect more - and essentially look at the specific improvement I had done and how it contributed to making the game better as a whole. Since the each DTC period was 1 hour long, and some aspects of the game (such as player animation, which required a couple of periods) needed more time than that, the tickets was useful for me to have better time management because I could look at the tickets and continue completing them rather than trying to remember where I left off the previous day. The issues section was also useful in marking bugs in the code - writing down the issue and what caused it, then how I fixed it. I commited filed after completing each 1-2 tickets. This way I could view older and newer versions of the file against each other and look at whether the improvements I had done had actually made the game better. This step was also important because I had an online backed-up copy of the file in case I lost the original source file - at one point, when I was trying to add a dropdown menu, I had deleted a previously used section of the code that was no longer needed. However, I had not noticed that it had also contained a function that I needed for the updated version of the game. Through GitHub, I was able to view the last uploaded file, and reverse this error. I also created branches when trialling new components, such as the bullets, which was an idea I got later in the game. Here, I created  a new branch for the bullet and worked on that branch. Then I looked at the older and newer versions of the file and decided that adding the bullets made the game more interesting and dynamic, so I merged the bullet branch on to the main branch. Using branches like this was useful when trialling different approaches and then choosing the best way, which would then be merged to the main branch.
