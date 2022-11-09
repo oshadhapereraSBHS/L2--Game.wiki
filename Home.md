@@ -453,5 +453,8 @@ Please refresh the page if the planning page (which is shown under the projects 
 
 ## Validation
 
+- index.html
 ![2022-11-09](https://user-images.githubusercontent.com/80649645/200768347-248f97fd-b1bf-4087-8112-f3787b2d3769.png)
+
+- styles.css
 ![2022-11-09 (1)](https://user-images.githubusercontent.com/80649645/200769607-3fa604eb-52ec-4e8e-9c48-3da3cc1a8ad9.png)
