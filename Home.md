@@ -482,8 +482,12 @@ Please refresh the page if the planning page (which is shown under the projects 
 ![2022-11-10 (6)](https://user-images.githubusercontent.com/80649645/200963836-05ca0225-7ee8-496e-aa2b-eb874ed46f92.png)
 
 
-### Video of testing
+### Video of testing game
 https://user-images.githubusercontent.com/80649645/201242847-d5628e50-c8a0-4988-9267-654e734dd144.mp4
+
+
+
+
 
 *Music sources used in game
 - Gfx Sounds https://gfxsounds.com/free-sound-effects
