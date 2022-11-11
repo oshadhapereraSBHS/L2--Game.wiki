@@ -5,7 +5,7 @@ Notes and examples on the game development process, trialling, debugging, and it
 - Player will have to jump or use bullets to stop enemies from hitting the player. Aim is to survive as long as possible.
 
 ### Winning and losing
-- Player has 3 lives. 1 life is lost each time enemy is touched. Can use bullets to shoot enemy. No of bullets available will depend on level chosen, and player will get 5 extra bullets for every coin collected. Player loses game when it has no more lives. Can replay to improve score.
+- Player has 3 lives. 1 life is lost each time enemy is touched. Can use bullets to shoot enemy. No of bullets available will depend on level chosen, and player will get an extra bullet for every coin collected. Player loses game when it has no more lives. Can replay to improve score.
 
 ### User control
 - Up key for player to jump. Other directional keys will not be used because the player will be constantly moving forward and cannot move horizontally or vertically except for jumping. 
@@ -482,4 +482,5 @@ Please refresh the page if the planning page (which is shown under the projects 
 ![2022-11-10 (6)](https://user-images.githubusercontent.com/80649645/200963836-05ca0225-7ee8-496e-aa2b-eb874ed46f92.png)
 
 
-
+### Video of testing
+https://user-images.githubusercontent.com/80649645/201242847-d5628e50-c8a0-4988-9267-654e734dd144.mp4
